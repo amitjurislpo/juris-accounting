@@ -74,6 +74,7 @@ export const extraSeoPages: SeoPageContent[] = [
       {
         eyebrow: "Roles",
         heading: "Controller, Bookkeeper, or CFO?",
+        related: { text: "law firm cash flow management", href: "/industries/agencies-consultancies-law-firms" },
         paragraphs: [
           "A bookkeeper records transactions, a controller keeps accounting accurate and closes the books, and a CFO uses those results to plan ahead. Many businesses add these layers in that order.",
           "Juris CFO does not act as an officer of your company or give legal, investment, or audit assurance advice.",
