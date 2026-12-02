@@ -5,6 +5,8 @@
 export type SeoFaq = {
   question: string;
   answer: string;
+  /** Links the first occurrence of `text` in the answer. */
+  link?: { text: string; href: string };
 };
 
 export type SeoSubsection = {
@@ -22,6 +24,8 @@ export type SeoSection = {
   bullets?: string[];
   /** Optional H3 blocks inside the section. */
   subsections?: SeoSubsection[];
+  /** Optional "Related industries" link under the section. */
+  related?: { text: string; href: string };
 };
 
 export type SeoPageContent = {

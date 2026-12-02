@@ -2,6 +2,8 @@ export type FaqItem = {
   slug: string;
   question: string;
   answer: string;
+  /** Links the first occurrence of `text` in the answer. */
+  link?: { text: string; href: string };
   category: "General" | "Bookkeeping" | "Accounting" | "Taxation" | "Controller Services" | "Pricing";
 };
 

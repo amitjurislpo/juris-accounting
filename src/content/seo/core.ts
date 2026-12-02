@@ -127,6 +127,7 @@ export const coreSeoPages: SeoPageContent[] = [
       {
         eyebrow: "Other services",
         heading: "Accounting services pricing and fractional CFO cost",
+        related: { text: "outsourced law firm accounting", href: "/industries/agencies-consultancies-law-firms" },
         paragraphs: [
           "Accounting services pricing adds review depth and statements; payroll services cost reflects headcount and pay frequency; fractional CFO cost reflects hours of senior involvement. Outsourced accounting cost is the sum of scoped parts.",
           "When comparing quotes, give every provider the same facts and ask what is excluded and what triggers a change in fee.",
