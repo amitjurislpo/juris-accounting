@@ -2,6 +2,7 @@ import { Check } from "lucide-react";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Reveal } from "@/components/motion/Reveal";
 import { FaqAccordion } from "@/components/faq/FaqAccordion";
+import { Link } from "@/components/ui/AppLink";
 import { seoPages } from "@/content/seo";
 import { site } from "@/content/site";
 
@@ -23,6 +24,7 @@ export function SeoContent({ path, part }: { path: string; part: "intro" | "faq"
     category: "General" as const,
     question: faq.question,
     answer: faq.answer,
+    link: faq.link,
   }));
 
   // Two separate top-level JSON-LD blocks (rather than one @graph) so simple
@@ -91,6 +93,14 @@ export function SeoContent({ path, part }: { path: string; part: "intro" | "faq"
                 ))}
               </div>
             ))}
+            {section.related && (
+              <p className="mt-6 text-sm text-fg-muted">
+                Related industries:{" "}
+                <Link href={section.related.href} className="text-silver underline underline-offset-4 hover:text-fg">
+                  {section.related.text}
+                </Link>
+              </p>
+            )}
           </Reveal>
         </Section>
       ))}

@@ -27,6 +27,7 @@ export const servicesSeoPages: SeoPageContent[] = [
       {
         eyebrow: "How it works",
         heading: "How does remote bookkeeping work?",
+        related: { text: "bookkeeping for law firms", href: "/industries/agencies-consultancies-law-firms" },
         paragraphs: [
           "Online bookkeeping services are delivered remotely: you securely share statements and documents, and our team records and reconciles them. Virtual bookkeeping services follow the same model, with a remote team in place of a desk in your office.",
           "Monthly bookkeeping services run on a regular cadence, with reconciliation after each statement closes. Cost depends on transaction volume, accounts, entities, and the state of your records, so Juris CFO gives a tailored quote after a short consultation, with final scope confirmed before work begins.",
@@ -81,6 +82,7 @@ export const servicesSeoPages: SeoPageContent[] = [
       {
         eyebrow: "Getting started",
         heading: "How do online accounting services work?",
+        related: { text: "law firm accounting services", href: "/industries/agencies-consultancies-law-firms" },
         paragraphs: [
           "Online accounting services are delivered remotely. You share access to your records, our team reviews and reconciles them, and financial reporting services follow at the frequency you agree. Final scope is confirmed with our team.",
         ],
@@ -187,6 +189,7 @@ export const servicesSeoPages: SeoPageContent[] = [
       {
         eyebrow: "Who it suits",
         heading: "Who needs a controller?",
+        related: { text: "law firm financial management", href: "/industries/agencies-consultancies-law-firms" },
         paragraphs: [
           "Controller services for small business make sense when complexity outgrows the people handling the books: several entities, an accounting team needing supervision, or an audit or financing ahead. Scope and terms are confirmed with our team.",
         ],

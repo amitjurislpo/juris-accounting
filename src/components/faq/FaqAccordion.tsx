@@ -2,8 +2,23 @@
 
 import { useState } from "react";
 import { Plus } from "lucide-react";
+import { Link } from "@/components/ui/AppLink";
 import type { FaqItem } from "@/content/faq";
 import { cn } from "@/lib/cn";
+
+function Answer({ answer, link }: FaqItem) {
+  const at = link ? answer.indexOf(link.text) : -1;
+  if (!link || at < 0) return answer;
+  return (
+    <>
+      {answer.slice(0, at)}
+      <Link href={link.href} className="text-silver underline underline-offset-4 hover:text-fg">
+        {link.text}
+      </Link>
+      {answer.slice(at + link.text.length)}
+    </>
+  );
+}
 
 /** `compact` shrinks type and spacing for use inside a narrow article column. */
 export function FaqAccordion({ items, compact = false }: { items: FaqItem[]; compact?: boolean }) {
@@ -85,7 +100,7 @@ export function FaqAccordion({ items, compact = false }: { items: FaqItem[]; com
             >
               <div className="min-h-0">
                 <p className={cn("max-w-2xl leading-relaxed text-fg-muted", compact ? "text-sm" : "text-sm md:text-base")}>
-                  {item.answer}
+                  <Answer {...item} />
                 </p>
               </div>
             </div>

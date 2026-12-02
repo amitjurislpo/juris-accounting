@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { IndustryPage } from "@/components/industries/IndustryPage";
+import { LawFirmIndustryPage } from "@/components/industries/LawFirmIndustryPage";
 import { industryPageList } from "@/content/industryPages";
 import { seoMetadata } from "@/content/seo";
 
@@ -30,6 +31,8 @@ export default async function IndustryDetailPage({
   const { slug } = await params;
   const industry = findIndustry(slug);
   if (!industry) notFound();
+
+  if (industry.id === "agencies-consultancies-law-firms") return <LawFirmIndustryPage />;
 
   return <IndustryPage industryId={industry.id} />;
 }

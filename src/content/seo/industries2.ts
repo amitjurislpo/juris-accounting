@@ -68,54 +68,39 @@ export const industries2SeoPages: SeoPageContent[] = [
     h1: "Law Firm Accounting Services",
     answer:
       "Law firm accounting services combine standard bookkeeping with careful handling of client funds, retainers and billable time. Juris CFO supports trust account reconciliation and utilization reporting, while the firm remains responsible for its own ethics and compliance obligations.",
-    sections: [
-      {
-        eyebrow: "Client Funds",
-        heading: "How does trust accounting for law firms work?",
-        paragraphs: [
-          "Trust accounting for law firms holds client money separately and records every entry against the specific client. IOLTA accounting rules vary by state, so check your state bar's rules.",
-          "Juris CFO supports bookkeeping and reconciliation of trust records in line with the firm's own rules. It does not provide legal services.",
-        ],
-      },
-      {
-        eyebrow: "Firm Operations",
-        heading: "Law firm bookkeeping, agencies and consultancies",
-        paragraphs: [
-          "Law firm bookkeeping best practices start with separate trust and operating accounts and monthly reconciliation. Agency bookkeeping and accounting for consultancies follow the same project-focused logic.",
-        ],
-        bullets: [
-          "Unbilled time and receivables reported monthly",
-          "Utilization and realization tracked",
-          "Retainers separated from earned revenue",
-          "Pass-through costs kept apart from revenue",
-        ],
-      },
-    ],
+    // Body copy lives in components/industries/LawFirmIndustryPage.tsx.
+    sections: [],
     faqs: [
       {
-        question: "How to do IOLTA three way reconciliation?",
+        question: "What do law firm accounting services include?",
         answer:
-          "Each month, compare the adjusted bank balance, the total of all client ledgers and the trust journal balance. All three should match. Investigate and document any difference immediately, and check your state bar's rules for specific requirements.",
+          "Law firm accounting services usually include bookkeeping, bank and credit-card reconciliations, financial statements, receivables and payables reporting, and, when scoped, trust account reconciliation. The exact deliverables are set out in your engagement letter.",
       },
       {
-        question: "What are law firm bookkeeping best practices?",
+        question: "What is the difference between law firm bookkeeping and accounting?",
         answer:
-          "Keep trust and operating funds strictly separate, record deposits promptly by client and matter, reconcile every account monthly and review reports before relying on them. Never commingle client money with firm money.",
+          "Bookkeeping for law firms records and categorizes transactions and reconciles accounts. Accounting reviews those records, prepares financial statements, and explains what the numbers mean. Most firms need both.",
       },
       {
-        question: "How to track billable time and retainers?",
+        question: "What is IOLTA accounting?",
         answer:
-          "Record time by client and matter, invoice promptly and apply retainers as work is performed. Unearned retainers remain a liability belonging to the client; earned amounts become revenue. Monthly unbilled-work reports show whether time converts to cash.",
+          "IOLTA accounting is the recordkeeping for Interest on Lawyers' Trust Accounts: pooled trust accounts for small or short-term client funds, where the interest goes to state legal-aid programs. Requirements vary by state, so check your state bar's rules.",
       },
       {
-        question: "Is Juris CFO's trust accounting IOLTA-compliant?",
+        question: "Can outsourced law firm accounting include trust-account support?",
         answer:
-          "Juris CFO supports reconciliation of trust records in line with your firm's own rules but does not certify compliance or provide legal services. Ethics and compliance responsibility stays with the firm, and state rules vary.",
+          "Yes. Law firm trust accounting support is included when it is confirmed in the written engagement scope. We agree the exact tasks, review steps, and the firm's continuing responsibilities before any trust-account work begins.",
       },
       {
-        question: "What is the difference between earned and unearned retainers?",
+        question: "How much does law firm accounting outsourcing cost?",
         answer:
-          "An unearned retainer is an advance payment for future work that generally belongs to the client until earned. An earned fee covers completed work and can move to operating funds. Rules vary by state.",
+          "Pricing depends on transaction volume, the number of accounts, the condition of existing records, and the services included. See our pricing page or book a consultation for a scoped quote.",
+        link: { text: "pricing page", href: "/pricing" },
+      },
+      {
+        question: "Do you also work with agencies and consultancies?",
+        answer:
+          "Yes. We provide bookkeeping, accounting, and reporting for consulting firms and agencies, including retainer tracking, utilization reporting, and separation of pass-through costs.",
       },
     ],
   },

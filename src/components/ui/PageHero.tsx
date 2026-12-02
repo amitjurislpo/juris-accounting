@@ -67,12 +67,15 @@ export function PageHero({
   eyebrow,
   title,
   description,
+  moreDescription,
   crumbs,
   children,
 }: {
   eyebrow?: string;
   title: React.ReactNode;
   description?: React.ReactNode;
+  /** Optional second paragraph under the description. */
+  moreDescription?: React.ReactNode;
   /** Breadcrumb trail after "Home". Defaults to one derived from the URL. */
   crumbs?: Crumb[];
   /** Optional actions (buttons) under the description. */
@@ -165,6 +168,11 @@ export function PageHero({
               style={enter(0.35)}
             >
               {description}
+            </p>
+          )}
+          {moreDescription && (
+            <p className="enter mt-4 max-w-2xl text-lg leading-relaxed text-fg-muted" style={enter(0.4)}>
+              {moreDescription}
             </p>
           )}
           {children && (
